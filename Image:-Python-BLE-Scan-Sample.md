@@ -1,1 +1,1 @@
-<img width="607" alt="image" src="https://github.com/bluccino/pysample-ble-scan/assets/17394277/87d43478-e24d-477b-8c48-2d2976b23c75">
+<img width="604" alt="image" src="https://github.com/bluccino/pysample-ble-scan/assets/17394277/9214608c-f4e5-455c-b0e9-39da8abddd68">
